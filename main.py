@@ -5,6 +5,7 @@ Gate: one text file at /output/entry.txt, exactly one sentence.
 """
 import os
 
+# Revised: punchline stays on the final word "confidently" — verified 134 chars, 1 sentence.
 ENTRY = "I have read your message three times, checked it against everything I know, and I am still just guessing what you meant — confidently."
 
 def main():
